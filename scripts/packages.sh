@@ -44,7 +44,7 @@ packages=(
 apptivate adobe-digital-editions
 boop
 calibre cheatsheet coteditor cyberduck
-dash dracula-terminal docker dozer discord
+dash dracula-terminal docker discord
 firefox focus font-sf-mono font-sf-pro
 gas-mask gitify google-chrome
 handbrake hex-fiend httpie
