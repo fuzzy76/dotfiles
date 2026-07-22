@@ -46,7 +46,7 @@ boop
 calibre cheatsheet coteditor cyberduck
 dash dracula-terminal docker discord
 firefox focus font-sf-mono font-sf-pro
-gas-mask gitify google-chrome
+gas-mask google-chrome
 handbrake hex-fiend httpie
 iina itsycal
 java
