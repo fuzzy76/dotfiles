@@ -52,7 +52,7 @@ iina itsycal
 java
 kobo
 latest libreoffice logitech-g-hub logi-options-plus
-makemkv messenger
+makemkv menutidy messenger
 numi
 omnidisksweeper
 qlstephen quicklook-json

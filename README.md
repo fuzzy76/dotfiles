@@ -73,7 +73,6 @@ These will probably be moved to issues once I feel the repo is stable:
 # Other stuff to install manually
 * Company software (Office including teams)
 * [QuickCrop](https://bendansby.com/apps/quickcrop.html)
-* [MenuTidy](https://jorviksoftware.cc/utilities/menutidy)
 
 # Settings I couldn't automate
 * Mission control on mousebutton 4
