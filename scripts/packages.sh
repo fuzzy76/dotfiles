@@ -36,10 +36,10 @@ done
 #pip install pip-tools virtualenv
 
 # Homebrew cask
-brew tap homebrew/cask-drivers
-brew tap homebrew/cask-fonts
 brew tap dracula/install
-brew tap sokoloffa/radiola
+brew trust --tap dracula/install
+brew tap perpetualbeta/jorvik
+brew trust --tap perpetualbeta/jorvik
 packages=(
 apptivate adobe-digital-editions
 boop
@@ -56,7 +56,6 @@ makemkv messenger
 numi
 omnidisksweeper
 qlstephen quicklook-json
-radiola
 sbarex-qlmarkdown sequel-ace shapes signal steam
 tablepro the-unarchiver thingsmacsandboxhelper
 utm
