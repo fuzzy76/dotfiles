@@ -33,6 +33,7 @@ zstyle -e ':completion:*:(ssh|scp|sftp|rsh|rsync):hosts' hosts 'reply=(${=${${(f
 alias gitall="ls | xargs -t -I{} git -C {}"
 alias finished="terminal-notifier -message 'Job done' -sound default"
 alias mau="open /Library/Application\ Support/Microsoft/MAU2.0/Microsoft\ AutoUpdate.app"
+alias ql="qlmanage -p"
 
 #-P10
 ############
