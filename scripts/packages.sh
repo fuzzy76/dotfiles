@@ -68,6 +68,9 @@ do
   brew install --cask --no-quarantine $item
 done
 
+brew tap spaquet/markify https://github.com/spaquet/markify.git
+brew install --cask spaquet/markify/markify
+
 # Composer
 packages=("psy/psysh" "squizlabs/php_codesniffer=*")
 for item in ${packages[*]}
