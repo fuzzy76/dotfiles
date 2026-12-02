@@ -57,7 +57,7 @@ numi
 omnidisksweeper
 qlstephen quicklook-json
 sbarex-qlmarkdown sequel-ace shapes signal steam
-tablepro the-unarchiver thingsmacsandboxhelper
+tablepro the-unarchiver tinyhand
 utm
 visual-studio-code vlc
 wordservice
